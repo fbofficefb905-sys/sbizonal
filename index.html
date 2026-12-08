@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sbizonal – Fast & Simple Loan Assistance</title>
-<meta name="description" content="Sbizonal helps you apply for personal, business, home, vehicle and education loans. Simple online application, quick callback, transparent guidance.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231f5eff'/%3E%3Cstop offset='1' stop-color='%230fb5a6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='11' fill='url(%23g)'/%3E%3Cpath d='M27 13.5c-1.6-2.2-4.2-3-7-3-3.6 0-6 1.8-6 4.6 0 6.2 12.6 3.2 12.6 9.6 0 2.9-2.6 4.8-6.6 4.8-3 0-5.7-1-7.4-3.2' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Sbizonal Mumbai, Maharashtra – Fast & Simple Loan Assistance</title>
+<meta name="description" content="Sbizonal, Mumbai, Maharashtra helps you apply for personal, business, home, vehicle and education loans. Simple online application, quick callback, transparent guidance.">
+<link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
@@ -50,6 +50,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdro
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{display:flex;align-items:center;gap:10px;font-family:'Poppins',sans-serif;font-weight:800;font-size:1.45rem;color:var(--navy);letter-spacing:-.01em}
 .logo svg{width:40px;height:40px;flex:none}
+.logo .logo-img{height:44px;width:auto;max-width:160px;object-fit:contain;flex:none}
+footer .logo .logo-img{background:#fff;border-radius:10px;padding:4px}
+.logo-text{display:flex;flex-direction:column;line-height:1.1}
+.logo-text small{font-family:'Inter',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-top:3px}
+footer .logo-text small{color:#7fb0ff}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.loc-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:99px;font-size:.85rem;font-weight:600;margin-bottom:18px;color:#e6eefc}
 nav ul{display:flex;list-style:none;gap:6px;align-items:center}
 nav a.link{display:block;padding:9px 14px;border-radius:10px;font-weight:600;font-size:.95rem;color:var(--text);transition:.2s}
 nav a.link:hover,nav a.link.active{background:#e8efff;color:var(--blue)}
@@ -192,6 +199,42 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
 .wa-float:hover{transform:scale(1.08)}
 .wa-float svg{width:30px;height:30px}
 
+/* chat assistant */
+.chat-fab{position:fixed;right:20px;bottom:90px;z-index:61;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,94,255,.45);transition:.25s}
+.chat-fab:hover{transform:scale(1.08)}
+.chat-fab svg{width:27px;height:27px}
+.chat-fab .dot{position:absolute;top:3px;right:3px;width:13px;height:13px;border-radius:50%;background:var(--gold);border:2px solid #fff}
+.chat-win{position:fixed;right:20px;bottom:160px;z-index:62;width:370px;max-width:calc(100vw - 24px);height:540px;max-height:calc(100vh - 180px);background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(11,31,58,.28);border:1px solid var(--line);display:none;flex-direction:column;overflow:hidden}
+.chat-win.open{display:flex;animation:fade .25s ease}
+.chat-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
+.chat-head .av{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.15);display:grid;place-items:center;flex:none}
+.chat-head .av svg{width:22px;height:22px}
+.chat-head b{display:block;font-family:'Poppins',sans-serif;font-size:1rem}
+.chat-head small{color:#a9bddb;font-size:.76rem}
+.chat-head button{margin-left:auto;background:none;border:0;color:#fff;cursor:pointer;padding:6px;border-radius:8px}
+.chat-head button:hover{background:rgba(255,255,255,.15)}
+.chat-body{flex:1;overflow-y:auto;padding:16px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.msg{max-width:86%;padding:10px 14px;border-radius:14px;font-size:.92rem;line-height:1.5;word-wrap:break-word}
+.msg.bot{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px;color:var(--text)}
+.msg.user{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.msg a{color:var(--blue);font-weight:700;text-decoration:underline}
+.msg.user a{color:#fff}
+.typing{display:inline-flex;gap:4px;padding:4px 0}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9aa8bd;animation:blink 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.chat-chips{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px 0;background:#fff;border-top:1px solid var(--line);max-height:104px;overflow-y:auto}
+.chat-chips button{font:inherit;font-size:.8rem;font-weight:600;padding:7px 12px;border-radius:99px;border:1.5px solid #cfdcf5;background:#f3f7ff;color:var(--blue);cursor:pointer;transition:.2s}
+.chat-chips button:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.chat-form{display:flex;gap:8px;padding:12px 14px;background:#fff}
+.chat-form input{flex:1;font:inherit;font-size:.92rem;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;min-width:0}
+.chat-form input:focus{outline:0;border-color:var(--blue)}
+.chat-form button{border:0;background:var(--blue);color:#fff;border-radius:12px;width:44px;cursor:pointer;display:grid;place-items:center}
+.chat-form button svg{width:19px;height:19px}
+@media(max-width:520px){
+  .chat-win{right:8px;left:8px;width:auto;bottom:156px;max-width:none}
+}
+
 .page{display:none}
 .page.show{display:block;animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -242,12 +285,17 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M12 8V5M8 14h.01M16 14h.01"/><circle cx="12" cy="4" r="1"/></symbol>
   <symbol id="i-wa" viewBox="0 0 32 32"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.18 1.6 6L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06C22.68 27.2 28 21.8 28 15.16 28 8.5 22.68 3 16.04 3Zm0 21.9c-1.74 0-3.44-.47-4.94-1.35l-.35-.2-4.2 1.1 1.12-4.1-.23-.38a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 5.4 0 9.8 4.4 9.8 9.8s-4.4 9.8-9.8 9.8Zm5.4-7.3c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.8-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.2-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.75-.72 2-1.4.25-.7.25-1.3.17-1.4-.07-.13-.27-.2-.57-.35Z"/></symbol>
 </svg>
 
 <header>
   <div class="container nav">
-    <a href="#home" class="logo" aria-label="Sbizonal home"><svg viewBox="0 0 40 40"><use href="#logo"/></svg>Sbizonal</a>
+    <a href="#home" class="logo" aria-label="Sbizonal Mumbai, Maharashtra home"><img class="logo-img" src="logo.png" alt="Sbizonal logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg viewBox="0 0 40 40" style="display:none"><use href="#logo"/></svg><span class="logo-text">Sbizonal<small>Mumbai, Maharashtra</small></span></a>
     <nav id="nav">
       <ul>
         <li><a class="link" href="#home" data-p="home">Home</a></li>
@@ -258,8 +306,11 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
         <li><a class="link" href="#contact" data-p="contact">Contact</a></li>
       </ul>
     </nav>
-    <a href="#apply" class="btn btn-primary top">Apply for Loan</a>
-    <button class="burger" id="burger" aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg></button>
+    <div class="nav-actions">
+      <a id="hWa" class="btn btn-wa top" target="_blank" rel="noopener" href="#"><svg class="i f"><use href="#i-wa"/></svg> WhatsApp</a>
+      <a href="#apply" class="btn btn-primary top">Apply for Loan</a>
+      <button class="burger" id="burger" aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
   </div>
 </header>
 
@@ -270,11 +321,13 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <div class="hero">
     <div class="container hero-grid">
       <div>
+        <div class="loc-pill"><svg class="i"><use href="#i-pin"/></svg> Sbizonal · Mumbai, Maharashtra</div>
         <h1>The right loan for your goals, <em>at the right time.</em></h1>
         <p class="lead">Personal, business, home, vehicle and education loans, all in one place. Fill out our simple online form and our team will get in touch with you quickly.</p>
         <div class="hero-cta">
           <a href="#apply" class="btn btn-primary">Apply for Loan <svg class="i"><use href="#i-arrow"/></svg></a>
           <a href="#calculator" class="btn btn-outline">Check EMI</a>
+          <a id="heroWa" class="btn btn-wa" target="_blank" rel="noopener" href="#"><svg class="i f"><use href="#i-wa"/></svg> Chat on WhatsApp</a>
         </div>
         <div class="trust">
           <div>Simple application</div>
@@ -340,7 +393,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
     <div class="container about-grid">
       <div>
         <div class="sec-head" style="text-align:left;margin:0 0 10px"><span class="tag">Who we are</span><h2>Making loans simple</h2></div>
-        <p style="color:var(--muted)">Sbizonal is a loan assistance platform that helps people apply for the loan that fits their needs. Our goal is to save you the trips to banks and offices: one simple online form, and our team stays with you through the rest of the process.</p>
+        <p style="color:var(--muted)">Sbizonal, based in Mumbai, Maharashtra, is a loan assistance platform that helps people apply for the loan that fits their needs. Our goal is to save you the trips to banks and offices: one simple online form, and our team stays with you through the rest of the process.</p>
         <ul>
           <li>All types of loans in one place</li>
           <li>Clear and direct communication</li>
@@ -424,6 +477,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
         <h3 style="margin-bottom:6px">Get in touch</h3>
         <div class="c-item"><div class="ico"><svg class="i"><use href="#i-phone"/></svg></div><div><h4>Phone / WhatsApp</h4><a id="cPhone" href="#"></a></div></div>
         <div class="c-item"><div class="ico"><svg class="i"><use href="#i-mail"/></svg></div><div><h4>Email</h4><a id="cMail" href="#"></a></div></div>
+        <div class="c-item"><div class="ico"><svg class="i"><use href="#i-pin"/></svg></div><div><h4>Location</h4><span>Sbizonal, Mumbai, Maharashtra, India</span></div></div>
         <div class="c-item"><div class="ico"><svg class="i"><use href="#i-clock"/></svg></div><div><h4>Working Hours</h4><span>Mon – Sat, 10:00 AM – 7:00 PM</span></div></div>
       </div>
       <div class="cta-band" style="display:flex;flex-direction:column;justify-content:center;align-items:center">
@@ -445,7 +499,7 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
         <!-- form view -->
         <div id="formView">
           <h2>Loan Application Form</h2>
-          <p class="sub">Please fill in all details correctly. Fields marked <i style="color:#e03b3b;font-style:normal">*</i> are required.</p>
+          <p class="sub">Please fill in all details correctly. Fields marked <i style="color:#e03b3b;font-style:normal">*</i> are required. Prefer to talk instead? <a id="aWa" target="_blank" rel="noopener" href="#" style="color:#1fae54;font-weight:700">Chat on WhatsApp</a></p>
           <div class="formerr" id="formErr"></div>
           <form id="loanForm" novalidate>
             <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
@@ -543,16 +597,16 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <div class="container">
     <div class="f-grid">
       <div>
-        <div class="logo"><svg viewBox="0 0 40 40"><use href="#logo"/></svg>Sbizonal</div>
+        <div class="logo"><img class="logo-img" src="logo.png" alt="Sbizonal logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg viewBox="0 0 40 40" style="display:none"><use href="#logo"/></svg><span class="logo-text">Sbizonal<small>Mumbai, Maharashtra</small></span></div>
         <p style="font-size:.94rem">A simple, clear and dependable platform for all your loan needs.</p>
       </div>
       <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#loans">Loans</a><a href="#calculator">EMI Calculator</a></div>
       <div><h4>Support</h4><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#apply">Apply for Loan</a></div>
-      <div><h4>Contact</h4><a id="fPhone" href="#"></a><a id="fMail" href="#"></a></div>
+      <div><h4>Contact</h4><a id="fPhone" href="#"></a><a id="fMail" href="#"></a><span style="display:block;padding:4px 0;font-size:.94rem">Mumbai, Maharashtra, India</span></div>
     </div>
     <div class="disc">
       <p>Disclaimer: Sbizonal is a loan assistance platform. Loan approval, interest rates and terms depend on the lender's policy and the applicant's eligibility. Information on this website is for general guidance only.</p>
-      <p class="copy">© <span id="yr"></span> Sbizonal. All rights reserved.</p>
+      <p class="copy">© <span id="yr"></span> Sbizonal, Mumbai, Maharashtra. All rights reserved.</p>
     </div>
   </div>
 </footer>
@@ -561,14 +615,29 @@ footer .disc{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-si
   <svg class="i f"><use href="#i-wa"/></svg>
 </a>
 
+<button class="chat-fab" id="chatFab" aria-label="Open chat assistant"><svg class="i"><use href="#i-chat"/></svg><span class="dot"></span></button>
+<div class="chat-win" id="chatWin" role="dialog" aria-label="Sbizonal chat assistant">
+  <div class="chat-head">
+    <div class="av"><svg class="i"><use href="#i-bot"/></svg></div>
+    <div><b>Sbizonal Assistant</b><small>Online · Replies instantly</small></div>
+    <button id="chatClose" aria-label="Close chat"><svg class="i"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" placeholder="Type your question..." autocomplete="off" maxlength="200">
+    <button type="submit" aria-label="Send message"><svg class="i"><use href="#i-send"/></svg></button>
+  </form>
+</div>
+
 <script>
 /* =====================================================
    SITE SETTINGS – change the email / number here
    ===================================================== */
 const CONFIG = {
   SITE_NAME: "Sbizonal",
-  EMAIL: "kumar@gmail.com",        // <-- Applications are delivered to this email (change here)
-  WHATSAPP: "917534820098"         // <-- With country code, no + or spaces (91 = India)
+  EMAIL: "sbhizonal@sbi40368.co.in",        // <-- Applications are delivered to this email (change here)
+  WHATSAPP: "......."         // <-- With country code, no + or spaces (91 = India)
 };
 /* ===================================================== */
 
@@ -585,6 +654,9 @@ $("#cMail").textContent = CONFIG.EMAIL;  $("#cMail").href = "mailto:" + CONFIG.E
 $("#fMail").textContent = CONFIG.EMAIL;  $("#fMail").href = "mailto:" + CONFIG.EMAIL;
 $("#cWa").href = waLink(hello);
 $("#waFloat").href = waLink(hello);
+$("#hWa").href = waLink(hello);
+$("#heroWa").href = waLink(hello);
+$("#aWa").href = waLink(hello);
 $("#yr").textContent = new Date().getFullYear();
 
 /* states */
@@ -703,6 +775,88 @@ Monthly Income: ₹${data["Monthly Income"]}`;
     btn.disabled = false; btn.textContent = "Submit Application";
   }
 });
+
+/* =====================================================
+   CHAT ASSISTANT (rule-based, runs fully in the browser)
+   Edit the KB list below to change or add answers.
+   ===================================================== */
+const chatEl = { fab:$("#chatFab"), win:$("#chatWin"), body:$("#chatBody"), chips:$("#chatChips"), form:$("#chatForm"), input:$("#chatInput") };
+let chatStarted = false;
+const A = (href, label) => `<a href="${href}" data-go>${label}</a>`;
+const WA = `<a href="${waLink(hello)}" target="_blank" rel="noopener">WhatsApp</a>`;
+const MAIN_CHIPS = ["Loan types","Documents needed","Eligibility","Interest rates","How long does it take?","Apply now","Contact us"];
+
+const KB = [
+  { k:/^(hi+|hello+|hey+|namaste|good (morning|afternoon|evening))\b/,
+    a:`Hello! Welcome to Sbizonal, Mumbai, Maharashtra. How can I help you today?` },
+  { k:/(thank|thanks|thx)/, a:`You're welcome! If you are ready, you can ${A("#apply","apply for a loan here")}.` },
+  { k:/\b(bye|goodbye)\b/, a:`Goodbye! Feel free to chat again anytime.` },
+  { k:/(against property|\blap\b|mortgage)/, a:`Loan Against Property lets you borrow a larger amount by pledging your property. Approval depends on the property's value and your profile. ${A("#apply","Apply now")}.` },
+  { k:/(personal loan|personal)/, a:`A Personal Loan can be used for weddings, medical needs, travel or other personal expenses. ${A("#apply","Apply now")}.` },
+  { k:/(business|working capital|msme|shop)/, a:`Our Business Loan helps you grow your business, buy stock or manage working capital. ${A("#apply","Apply now")}.` },
+  { k:/(home loan|house|housing|flat|plot|construction|renovat)/, a:`A Home Loan helps you buy, build or renovate a house. ${A("#apply","Apply now")}.` },
+  { k:/(vehicle|\bcar\b|bike|scooter|auto loan|two.?wheeler)/, a:`A Vehicle Loan helps you buy a new or used car, bike or commercial vehicle. ${A("#apply","Apply now")}.` },
+  { k:/(education|study|student|college|tuition|abroad)/, a:`An Education Loan covers tuition fees and study expenses in India or abroad. ${A("#apply","Apply now")}.` },
+  { k:/(loan types?|types of loan|which loans?|what loans?|services|products|offer)/, a:`We help with Personal, Business, Home, Vehicle and Education loans, plus Loan Against Property. See details on our ${A("#loans","Loans page")} or ${A("#apply","apply now")}.` },
+  { k:/(document|docs|kyc|proof|paperwork|papers)/, a:`Commonly required documents are an ID proof, address proof, income proof and recent bank statements. The exact list can vary by loan type, and our team will confirm it with you.` },
+  { k:/(eligib|qualify|criteria|who can|requirement)/, a:`Eligibility depends on the lender and loan type. Generally lenders look at stable income, repayment history, credit score and valid KYC documents. Approval is not guaranteed, and our team can guide you after you ${A("#apply","apply")}.` },
+  { k:/(cibil|credit score|credit history|\bscore\b)/, a:`A good credit score generally improves your chances and terms, but the minimum required differs by lender. Our team can tell you more after reviewing your application.` },
+  { k:/(interest|rate|roi)/, a:`Interest rates are set by the lender and depend on the loan type, amount, tenure and your profile. Use our ${A("#calculator","EMI Calculator")} to estimate payments, and our team will share the actual rate for your case.` },
+  { k:/(emi|instal|monthly|calculator|repay)/, a:`You can estimate your monthly payment with our ${A("#calculator","EMI Calculator")}. The result is an estimate; the actual EMI depends on the lender's terms.` },
+  { k:/(how long|how much time|time|days|fast|quick|disburs|urgent)/, a:`Timelines depend on the lender, loan type and how quickly documents are submitted. We keep the process as fast as possible. Start by ${A("#apply","filling the form")} and our team will contact you.` },
+  { k:/(fee|charge|cost|processing|free)/, a:`There is no fee to submit the online form. Any lender charges are explained clearly before the process moves ahead.` },
+  { k:/(safe|secure|privacy|data|trust|genuine|fraud)/, a:`Your details are used only for the loan process. Please read our ${A("#privacy","Privacy Policy")}. Never share OTPs or banking passwords with anyone.` },
+  { k:/(apply|application|start|form|submit|register)/, a:`You can apply in a few minutes. ${A("#apply","Open the application form")} and our team will contact you after you submit.` },
+  { k:/(contact|phone|call|email|mail|number|whatsapp|talk|human|agent|support|address|location|where|mumbai|maharashtra|office)/,
+    a:`Sbizonal is based in Mumbai, Maharashtra. You can chat with us on ${WA}, call ${displayPhone}, or email ${CONFIG.EMAIL}. See the ${A("#contact","Contact page")} too.` }
+];
+const FALLBACK = `I'm not sure about that one. You can pick a topic below, or talk to our team directly on ${WA}.`;
+
+function chatScroll(){ chatEl.body.scrollTop = chatEl.body.scrollHeight; }
+function chatAdd(content, who, asHtml){
+  const d = document.createElement("div");
+  d.className = "msg " + who;
+  if(asHtml) d.innerHTML = content; else d.textContent = content;
+  chatEl.body.appendChild(d); chatScroll(); return d;
+}
+function chatBot(html){
+  const t = chatAdd('<span class="typing"><i></i><i></i><i></i></span>', "bot", true);
+  setTimeout(() => { t.innerHTML = html; chatScroll(); }, 550);
+}
+function chatChipsRender(list){
+  chatEl.chips.innerHTML = "";
+  list.forEach(label => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = label;
+    b.onclick = () => chatAsk(label);
+    chatEl.chips.appendChild(b);
+  });
+}
+function chatAsk(q){
+  q = q.trim(); if(!q) return;
+  chatAdd(q, "user", false);
+  const t = q.toLowerCase();
+  const hit = KB.find(it => it.k.test(t));
+  chatBot(hit ? hit.a : FALLBACK);
+}
+function chatToggle(open){
+  const show = open === undefined ? !chatEl.win.classList.contains("open") : open;
+  chatEl.win.classList.toggle("open", show);
+  chatEl.fab.querySelector(".dot").style.display = "none";
+  if(show){
+    if(!chatStarted){
+      chatStarted = true;
+      chatBot("Hi! I'm the Sbizonal assistant. Ask me about loans, documents, eligibility or how to apply.");
+      chatChipsRender(MAIN_CHIPS);
+    }
+    setTimeout(() => chatEl.input.focus(), 200);
+  }
+}
+chatEl.fab.onclick = () => chatToggle();
+$("#chatClose").onclick = () => chatToggle(false);
+chatEl.form.addEventListener("submit", e => { e.preventDefault(); const v = chatEl.input.value; chatEl.input.value = ""; chatAsk(v); });
+chatEl.body.addEventListener("click", e => { if(e.target.closest("a[data-go]")) chatToggle(false); });
+document.addEventListener("keydown", e => { if(e.key === "Escape") chatToggle(false); });
 </script>
 </body>
 </html>
